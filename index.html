@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="asset/powder.png">
+    <title>MatchaTown</title>
+<body>
+
+<!--Navbar-->
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top">
+  <div class="container-fluid px-5"> 
+    <!--Left Side-->
+    <a class="navbar-brand text-white fw-bold" href="#">MATON</a>
+    <div class="collapse navbar-collapse ms-4" id="navbarNav"> 
+        <li class="nav-item">
+          <a class="nav-link active text-white" href="#home">
+            Home <i class="bi bi-cup-hot"></i>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#product">
+            Products <i class="bi bi-box-arrow-up-right"></i>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="#testimonial">
+            Testimonial <i class="bi bi-box-arrow-up-right"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!--Right Side-->
+    <div class="d-flex">
+      <a href="#" class="nav-link text-white">
+        Sign in <i class="bi bi-arrow-right"></i>
+      </a>
+      <a href="#" class="nav-link text-white">
+        My Cart <i class="bi bi-cart"></i>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!--Home-->
+<div id="home" class="container-fluid hero-home text-center py-5 px-4 px-md-5">
+  <div class="row align-items-center gx-4 gy-5">
+    <!--Left Column-->
+    <div class="col-12 col-md-3 text-white text-md-start">
+      <h5 class="fw-semibold">Free Starter Kits</h5>
+      <p class="mb-2">Free beginner kit with orders over $50.</p>
+      <img src="asset/matcha-top.png" class="img-fluid hero-icon rounded mb-3" alt="Matcha Bowl">
+      <p class="mb-2">Free shipping on orders over $30! <strong>Limited time only!</strong></p>
+      <h5 class="fw-semibold">プレミアム抹茶</h5>
+    </div>
+
+    <!--Center Column-->
+    <div class="col-12 col-md-6">
+      <h1 class="hero-title text-white fw-bold display-3 display-md-2 display-lg-1 mb-4">
+        Best Matcha<br>in Town
+      </h1>
+      <img src="asset/whisk.png" class="img-fluid hero-img mx-auto d-block" alt="Matcha Bowl">
+    </div>
+
+    <!--Right Column-->
+    <div class="col-12 col-md-3 text-white text-md-start">
+      <img src="asset/matcha-glass.png" class="img-fluid hero-icon rounded mb-3" alt="Matcha Bowl">
+      <h5 class="fw-semibold">Premium Matcha</h5>
+      <p class="mb-2">Premium quality, made from first-harvest tea leaves.</p>
+      <p class="mb-3">30gr</p>
+      <button class="btn btn-custom px-4">Shop Now</button>
+    </div>
+  </div>
+</div>
+
+<!--About-->
+<section id="about" class="container py-5 about">
+  <div class="row">
+    <!--Left Text-->
+    <div class="col-md-4 d-flex align-items-center">
+      <h2 class="fw-bold">Experience<br>Wellness with<br>Every Sip</h2>
+    </div>
+
+    <!--Right Image-->
+    <div class="col-md-8">
+      <div class="row g-3">
+        <div class="col-md-6 text-center">
+          <div class="card border-0 shadow-sm about-card">
+            <img src="asset/matcha-hand.png" class="img-fluid" alt="Anti Oxidant">
+          </div>
+        </div>
+        <div class="col-md-6 text-center">
+          <div class="card border-0 shadow-sm about">
+            <img src="asset/matcha-powder.png" class="img-fluid" alt="Relax & Focus">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--3 Column-->
+  <div class="row text-center mt-5">
+    <div class="col-md-4">
+      <img src="asset/matcha-top.png" class="mb-3" width="60" alt="Rich Flavor">
+      <h6 class="fw-bold">Rich Flavor & Vibrant Color</h6>
+      <p class="text-muted">Perfectly balanced umami taste with a bright green hue.</p>
+    </div>
+    <div class="col-md-4">
+      <img src="asset/glass.png" class="mb-3" width="60" alt="Japanese Matcha">
+      <h6 class="fw-bold">Authentic Japanese Matcha</h6>
+      <p class="text-muted">100% ceremonial grade matcha with rich umami flavor and no bitterness.</p>
+    </div>
+    <div class="col-md-4">
+      <img src="asset/whisk.png" class="mb-3" width="60" alt="Health & Sustainability">
+      <h6 class="fw-bold">Health & Sustainability</h6>
+      <p class="text-muted">Packed with antioxidants, produced using eco-friendly practices.</p>
+    </div>
+  </div>
+</section>
+
+<!--Product-->
+<section id="product" class="py-5">
+  <div class="container">
+    <h2 class="section-title">Discover the World of Matcha</h2>
+    <div class="product-grid">
+      <div class="card p-3">
+        <h5 class="fw-bold">Culinary Grade Matcha</h5>
+        <p class="text-muted small">Balanced taste, perfect for cooking, lattes, and daily drinks.</p>
+        <span class="price">$18 <small>/30 gr</small></span>
+        <img src="asset/ceremonial.png" class="img-fluid mt-2" alt="Culinary Matcha">
+      </div>
+
+      <div class="card p-3">
+        <h5 class="fw-bold">Matcha White-Green Chawan</h5>
+        <p class="text-muted small">Traditional handcrafted bowl, ideal for preparing and drinking matcha.</p>
+        <span class="price">$28</span>
+        <img src="asset/white-chawan.png" class="img-fluid mt-3" alt="Ceremonial Matcha">
+      </div>
+
+      <div class="card p-3">
+        <h5 class="fw-bold">Matcha Tea Pot</h5>
+        <p class="text-muted small">Elegant teapot designed to brew matcha and other teas with style.</p>
+        <span class="price">$32</span>
+        <img src="asset/tea-pot.png" class="img-fluid mt-2" alt="Seasonal Matcha">
+      </div>
+
+      <div class="card p-3">
+        <h5 class="fw-bold">Bamboo Whisk</h5>
+        <p class="text-muted small">Authentic chasen whisk, essential for frothy and smooth matcha.</p>
+        <span class="price">$12</span>
+        <img src="asset/chasen.png" class="img-fluid mb-2" alt="Whisk">
+      </div>
+
+      <div class="card p-3">
+        <h5 class="fw-bold">Matcha Mug</h5>
+        <p class="text-muted small">Minimalist ceramic mug, perfect for enjoying warm matcha drinks.</p>
+        <span class="price">$10</span>
+        <img src="asset/mug.png" class="img-fluid mb-2" alt="Mug">
+      </div>
+
+      <div class="card p-3">
+        <h5 class="fw-bold">Bamboo Spoon</h5>
+        <p class="text-muted small">Traditional bamboo spoon (chashaku) for precise matcha serving.</p>
+        <span class="price">$8</span>
+        <img src="asset/spoon.png" class="img-fluid mb-2" alt="Spoon">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Testimonial-->
+<section id="testimonial" class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <!--Left Column-->
+      <div class="col-md-4 mb-4">
+        <div class="card border-0 shadow-sm h-100 matcha-img">
+          <img src="asset/matcha-latte.jpg" class="img-fluid" alt="Latte Mix">
+          <div class="card-body">
+            <h6 class="fw-bold">Matcha Latte Mix <span class="float-end fw-bold">$4</span></h6>
+            <p class="small text-muted">Pre-mixed matcha latte with natural sweetener and creamy finish.</p>
+          </div>
+        </div>
+      </div>
+
+      <!--Center Column-->
+      <div class="col-md-4 text-center mb-4">
+        <h2 class="fw-bold">Matcha Pairing<br>Essentials</h2>
+        <p class="text-muted">Explore ideal matcha pairings!<br>
+          Our kits include premium matcha, tips to elevate your experience.
+        </p>
+        <a href="#" class="btn btn-custom px-4">Explore All Products</a>
+      </div>
+
+      <!--Right Column-->
+      <div class="col-md-4 mb-4">
+        <div class="card border-0 shadow-sm h-100 matcha-img">
+          <img src="asset/tiramisu.jpg" class="img-fluid" alt="Cake Kit">
+          <div class="card-body">
+            <h6 class="fw-bold">Matcha Tiramisu<span class="float-end fw-bold">$5</span></h6>
+            <p class="small text-muted">Creamy layers infused with premium matcha for a unique dessert experience.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Footer-->
+<footer class="footer-custom text-white py-5">
+  <div class="container-fluid px-5">
+    <div class="row align-items-start">
+      <!--Left Side-->
+      <div class="col-lg-6 mb-4">
+        <h2 class="fw-bold mb-2">Save up to 50% or more on matcha powder</h2>
+        <p class="text-white-50 mb-4">Get 50% off our premium matcha powder this double date</p>
+        <button class="btn btn-custom px-4 mb-4">
+          Subscribe Us
+        </button>
+        <div class="row mb-2">
+          <div class="col-6">
+            <span class="d-block mb-1">+62 812 3456 7890</span>
+          </div>
+          <div class="col-6">
+            <span>maton@gmail.com</span>
+          </div>
+        </div>
+        <div class="row mt-3">
+          <div class="col-6">
+            <a href="#product" class="footer-link d-block mb-3">Matcha powder <i class="bi bi-box-arrow-up-right"></i></a>
+            <a href="#product" class="footer-link d-block">Matcha starter kit <i class="bi bi-box-arrow-up-right"></i></a>
+          </div>
+          <div class="col-6">
+            <a href="#testimonial" class="footer-link d-block mb-3">Matcha latte mix <i class="bi bi-box-arrow-up-right"></i></a>
+            <a href="#testimonial" class="footer-link d-block">Matcha tiramisu <i class="bi bi-box-arrow-up-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!--Right Side-->
+      <div class="col-lg-6 text-lg-end text-md-start">
+        <nav class="mb-3">
+          <a href="#home" class="footer-link mx-2">Home</a>
+          <a href="#product" class="footer-link mx-2">Products</a>
+          <a href="#testimonial" class="footer-link mx-2">Testimonials</a>
+        </nav>
+        <img src="asset/matcha-footer.png" alt="matcha" class="img-fluid rounded-3 w-50">
+      </div>
+    </div>
+
+    <!--Bottom Line-->
+    <div class="d-flex flex-wrap justify-content-between mt-4 small text-white-50">
+      <span>maton © 2024</span>
+      <div>
+        <a href="#" class="footer-link mx-2">Privacy & policy</a>
+        <a href="#" class="footer-link mx-2">Terms & conditions</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
